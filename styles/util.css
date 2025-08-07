@@ -1,0 +1,99 @@
+.btn{
+    display: inline-block;
+    font-weight: 600;
+    text-decoration: none;
+    letter-spacing: -0.05em;
+    background-color: var(--clr-violet);
+    color: var(--clr-light);
+    padding: 0.5em 1em;
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px var(--clr-violet);
+}
+
+.container{
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0.2rem;
+    padding-right: 0.2rem;
+}
+
+.section{
+    margin-top: 5rem;
+}
+
+.reveal{
+    position: relative;
+    transform: translateY(70px);
+    opacity: 0;
+    transition: all 1s ease;
+}
+
+.reveal.active{
+    transform: translateY(0px);
+    opacity: 1;
+}
+
+.reveal__description-left{
+    position: relative;
+    transform: translateX(-200px) translateY(200px);
+    opacity: 0;
+    transition: all 1s ease;
+}
+
+.reveal__description-left.active{
+    transform: translateX(0px) translateX(0px);
+    opacity: 1;
+}
+
+.reveal__description-right{
+    position: relative;
+    transform: translateX(200px) translateY(200px);
+    opacity: 0;
+    transition: all 1s ease;
+}
+
+.reveal__description-right.active{
+    transform: translateX(0px) translateY(0px);
+    opacity: 1;
+}
+
+@media (min-width: 475px) {
+    .container{
+        max-width: 475px;
+    }
+}
+
+@media (min-width: 640px) {
+    .container{
+        max-width: 640px;
+    }
+}
+
+@media (min-width: 768px) {
+    .container{
+        max-width: 768px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .container{
+        max-width: 1024px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .container{
+        max-width: 1280px;
+    }
+}
+
+@media (min-width: 1536px) {
+    .container{
+        max-width: 1536px;
+    }
+}
